@@ -1,0 +1,6 @@
+{
+  "name": "Broadsheet Marks",
+  "description": "A minimal, warm brown newsprint bookmark collection with bespoke black-and-white character sketch doodles and pastel broadsheet panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

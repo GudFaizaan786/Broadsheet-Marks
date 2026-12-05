@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --paper-canvas: #E4D7C3;
+  --paper-surface: #EDE2D1;
+  --paper-elevated: #F3EAD9;
+  --ink-primary: #211812;
+  --ink-secondary: #5B4A3B;
+  --ink-muted: #786554;
+  --rule-hairline: rgba(49, 35, 24, 0.17);
+  --rule-strong: rgba(49, 35, 24, 0.34);
+}
+
+html {
+  background-color: var(--paper-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--paper-canvas);
+  background-image:
+    radial-gradient(at 15% 10%, rgba(255, 248, 236, 0.42) 0px, transparent 50%),
+    radial-gradient(at 85% 90%, rgba(164, 134, 99, 0.16) 0px, transparent 55%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.048'/%3E%3C/svg%3E");
+  color: var(--ink-primary);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Blend white-paper raster ink sketches seamlessly onto pastel & brown newsprint */
+.ink-sketch-blend {
+  mix-blend-mode: multiply;
+  filter: contrast(1.16) brightness(1.04);
+}
+
+/* Crisp double-rule broadsheet divider */
+.broadsheet-double-rule {
+  border-top: 2px solid var(--ink-primary);
+  border-bottom: 1px solid var(--ink-primary);
+  height: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
